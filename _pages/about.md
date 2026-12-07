@@ -118,6 +118,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 ## Technical Reports:
 
+- Chao Ma, Shun Jia, **<u>Chuan Qin</u>**, Qiangsheng Bai, Heng Li, Yang Zhang, Yang Zhao, Jiawei Kang, Li Zhang, Qiang Fu. CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking. arXiv preprint arXiv:2611.40710, 2026. [[technical report]](https://arxiv.org/pdf/2611.40710)
+
 - Wenxi Xu, **<u>Chuan Qin*</u>**, Zihan Wang, Zixing Chen, Le Zhang, Jingbo Zhou, Hao Wang, Yuanchun Zhou, Hengshu Zhu*. RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research. arXiv preprint arXiv:2611.32508, 2026. [[technical report]](https://arxiv.org/abs/2611.32508) [[RSI Evaluation]](https://www.scihorizon.cn/SelfEvolution)
 
 - Maokai Qin, **<u>Chuan Qin*</u>**, Qi Zhang, Dianyu Liu, Zirui Liu, Hongting Niu, Yuanchun Zhou, Hengshu Zhu*. SciHorizon-eLab: An Agentic Protocol-to-Task Compiler for Scalable Benchmarking of Scientific Embodied Agents. arXiv preprint arXiv:2609.30971, 2026. [[technical report]](https://arxiv.org/abs/2609.30971) [[Github]](https://github.com/SciHorizon-elab/SciHorizon-elab)
