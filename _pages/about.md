@@ -24,6 +24,7 @@ Dr. Chuan Qin is currently an Associate Professor at the Computer Network Inform
 Our research group is continuously recruiting **self-motivated undergraduate, master's, and Ph.D. students** to join us. We are also looking for **full-stack engineers** to join us in building and advancing our research platforms. Interested students and engineers are welcome to reach out via email (**qinchuan [AT] cnic.cn**) with your CV attached.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper has been accepted by IEEE Transactions on Mobile Computing (TMC). Congrats to all the collaborators!
 - *2026.11*: &nbsp;🎉🎉 Our technical report on RecurSciBench is now on arXiv! [[Technical Report]](https://arxiv.org/abs/2611.32508)
 - *2026.11*: &nbsp;🎉🎉 Our paper, [[BioHarness]](https://academic.oup.com/bioinformatics/article/42/11/btag795/8993779), has been published in Bioinformatics, and our [[SciMatrix·xCompass]](https://xcompass.scimatrix.cn) system is now live! Congrats to all collaborators, and welcome to try out the system!
 - *2026.10*: &nbsp;🎉🎉 Our [RSI Evaluation](https://scihorizon.cn/SelfEvolution) module for AI4Science is now live on the [SciHorizon](https://www.scihorizon.cn/) platform, enabling continuously self-evolving benchmarks and systematic evaluation of self-improving AI agents for scientific research. Stay tuned!
@@ -125,6 +126,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 ## In the Year of 2026:
+
+- Tianfu Wang, Xichong Zhang, Qilin Fan, Chao Wang, **<u>Chuan Qin</u>**, Liwei Deng, Junyang Wang, Wei Wu, Zhengyu Hu, Li Shen, Hui Xiong. CONAL: Towards Constraint-aware Learning for Resource Allocation in NFV-enabled Networks. IEEE Transactions on Mobile Computing **(IEEE TMC)**, 2026.
 
 - Han Wu, Le Zhang, **<u>Chuan Qin</u>**, Rui Zha, Chen Zhu, Hengshu Zhu, Richang Hong. Customized Technological Forecasting With Multiview Hybrid Graph Learning. IEEE Transactions on Computational Social Systems **(IEEE TCSS)**, 2026. [[paper]](https://ieeexplore.ieee.org/document/11802625)
 
