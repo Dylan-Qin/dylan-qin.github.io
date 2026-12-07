@@ -24,7 +24,7 @@ Dr. Chuan Qin is currently an Associate Professor at the Computer Network Inform
 Our research group is continuously recruiting **self-motivated undergraduate, master's, and Ph.D. students** to join us. We are also looking for **full-stack engineers** to join us in building and advancing our research platforms. Interested students and engineers are welcome to reach out via email (**qinchuan [AT] cnic.cn**) with your CV attached.
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper has been accepted by IEEE Transactions on Mobile Computing (TMC). Congrats to all the collaborators!
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted by IEEE Transactions on Mobile Computing (TMC). Congrats to all the collaborators!
 - *2026.11*: &nbsp;🎉🎉 Our technical report on RecurSciBench is now on arXiv! [[Technical Report]](https://arxiv.org/abs/2611.32508)
 - *2026.11*: &nbsp;🎉🎉 Our paper, [[BioHarness]](https://academic.oup.com/bioinformatics/article/42/11/btag795/8993779), has been published in Bioinformatics, and our [[SciMatrix·xCompass]](https://xcompass.scimatrix.cn) system is now live! Congrats to all collaborators, and welcome to try out the system!
 - *2026.10*: &nbsp;🎉🎉 Our [RSI Evaluation](https://scihorizon.cn/SelfEvolution) module for AI4Science is now live on the [SciHorizon](https://www.scihorizon.cn/) platform, enabling continuously self-evolving benchmarks and systematic evaluation of self-improving AI agents for scientific research. Stay tuned!
